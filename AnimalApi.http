@@ -1,0 +1,34 @@
+@AnimalApi_HostAddress = http://localhost:5034
+
+### Hämta alla patienter
+GET {{AnimalApi_HostAddress}}/api/patients
+Accept: application/json
+
+### Hämta en patient med id
+GET {{AnimalApi_HostAddress}}/api/patients/1
+Accept: application/json
+
+### Skapa en ny patient
+POST {{AnimalApi_HostAddress}}/api/patients
+Content-Type: application/json
+
+{
+  "name": "Kalle",
+  "species": "Papegoja",
+  "age": 12,
+  "ownerName": "Lisa Berg"
+}
+
+### Uppdatera en patient
+PUT {{AnimalApi_HostAddress}}/api/patients/1
+Content-Type: application/json
+
+{
+  "name": "Fido",
+  "species": "Hund",
+  "age": 6,
+  "ownerName": "Anna Svensson"
+}
+
+### Ta bort en patient
+DELETE {{AnimalApi_HostAddress}}/api/patients/2
